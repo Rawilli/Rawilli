@@ -7,7 +7,7 @@ Fourteen years in nuclear power taught me one rule: if you cannot prove it works
 ## What I build
 
 - **AI solutions fitted to a business.** I start with how the business runs, find the repeat work that costs the most time, and build what fits: invoices, payment reminders, bank matching, bookings, replies and reports.
-- **Ready made agents.** Each one does one job every week: client acquisition, funding intelligence, brand visibility and market intelligence.
+- **Ready made agents.** Five agents, each doing one job for a business, and nothing goes out without the owner's approval: [Client acquisition](https://github.com/Rawilli/client-acquisition-agent), [Funding intelligence](https://github.com/Rawilli/funding-intelligence-agent), [Brand visibility](https://github.com/Rawilli/brand-visibility-agent), [Market intelligence](https://github.com/Rawilli/market-intelligence-agent) and [Executive intelligence](https://github.com/Rawilli/executive-intelligence-agent).
 - **Voice AI.** Agents that answer calls and run first round interviews, with every answer captured, scored and reported.
 
 ## How I build
